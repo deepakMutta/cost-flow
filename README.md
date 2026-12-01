@@ -2,7 +2,7 @@
 
 ### Inference-Time Cost Guidance of Flow-Matching Policies for Robot Navigation and Manipulation
 
-**Venkata Sai Deepak Mutta and Soroush Korivand**  
+**Venkata Sai Deepak Mutta and Dr.Soroush Korivand**  
 Michael W. Hall School of Mechanical Engineering, Mississippi State University
 
 ## Overview
